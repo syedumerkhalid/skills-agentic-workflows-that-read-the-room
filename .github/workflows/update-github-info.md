@@ -19,6 +19,7 @@ network:
     - copilot
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit: true
   web-fetch: {}
@@ -39,6 +40,9 @@ Use these sources:
 - `notes/mona-notes.md`
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
+
+Use the `web-fetch` tool to fetch the Awesome Copilot workflows page as an additional source.
 
 Update `site/content/github-info.md` with concise,
 practical updates for readers and include source context when content comes
