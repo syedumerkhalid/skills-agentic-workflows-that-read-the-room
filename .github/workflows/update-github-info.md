@@ -12,7 +12,7 @@ permissions:
 strict: true
 checkout: {}
 model-routing: false
-model: copilot/gpt-5
+model: copilot/claude-sonnet-5.6
 engine:
   id: copilot
   copilot-sdk: true
