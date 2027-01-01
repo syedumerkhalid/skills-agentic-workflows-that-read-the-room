@@ -11,9 +11,17 @@ permissions:
   pull-requests: read
 strict: true
 checkout: {}
+model-routing: false
 engine:
   id: copilot
   copilot-sdk: true
+  args:
+    - --allow-url
+    - github.blog
+    - --allow-url
+    - github.com
+    - --allow-url
+    - awesome-copilot.github.com
 network:
   allowed:
     - copilot
@@ -21,8 +29,8 @@ network:
     - github.com
     - awesome-copilot.github.com
 tools:
+  bash: [curl]
   edit: true
-  web-fetch: {}
 safe-outputs:
   create-pull-request:
     title-prefix: "GitHub Info Update: "
@@ -42,7 +50,9 @@ Use these sources:
 - GitHub Changelog: https://github.blog/changelog/
 - Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
 
-Use the `web-fetch` tool to fetch the Awesome Copilot workflows page as an additional source.
+Fetch each web page with `curl --fail --location <URL>`. Copilot's API-proxy
+mode disables its native web-fetch tool, so use the shell instead. URL permissions
+and the network allowlist are limited to the source hosts above.
 
 Update `site/content/github-info.md` with concise,
 practical updates for readers and include source context when content comes
