@@ -12,6 +12,7 @@ permissions:
 strict: true
 checkout: {}
 model-routing: false
+model: copilot/gpt-5
 engine:
   id: copilot
   copilot-sdk: true
